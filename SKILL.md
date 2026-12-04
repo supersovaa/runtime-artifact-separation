@@ -7,6 +7,14 @@ description: Use when preparing development or test environments, configuring pa
 
 When selecting a location, determine whether the file supports execution or is an output retained for later use. Place the two categories in separate directory roots.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| 運用・保守 | 開発・テストの実行環境と成果物の保存先を整える |
+| 実装 | ファイルを出力する生成処理を実装する |
+| テスト・検証 | ファイルを出力するテストを実行する |
+
 ## Core rule
 
 Before creating or selecting a file output location, identify its purpose:
